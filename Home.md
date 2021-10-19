@@ -43,6 +43,4 @@ For Python
 pyspark
 ```
 
-
-
-
+<img src="https://github.com/simonrenauld/09-Apache-Spark/blob/main/pictures/pyspark.PNG" alt="alt text" width="900" height="300">
