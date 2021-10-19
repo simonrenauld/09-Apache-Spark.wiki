@@ -55,6 +55,6 @@ For executor to perform work in parallel, Sparks break up the data into chunks(p
 
 **Transformation types:**
 
-Narrow dependencies : Each input partition will contribute to only one output partition
+**Narrow dependencies:** Each input partition will contribute to only one output partition
 
-Wide Dependencies : Will have input partitions contributing to many output partitions
+**Wide Dependencies:** Will have input partitions contributing to many output partitions
