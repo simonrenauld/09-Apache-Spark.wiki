@@ -69,5 +69,5 @@ divisBy2.count()
 
 ## 1.3. Access Spark UI 
 
-<img src="https://github.com/simonrenauld/09-Apache-Spark/blob/main/pictures/SparkUI.PNG" alt="alt text" width="900" height="300">
+<img src="https://github.com/simonrenauld/09-Apache-Spark/blob/main/pictures/SparkUI.PNG" alt="alt text" width="800" height="500">
 
