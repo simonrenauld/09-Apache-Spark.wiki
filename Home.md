@@ -67,3 +67,7 @@ divisBy2 = myRange.where("number % 2 = 0")
 divisBy2.count()
 ```
 
+## 1.3. Access Spark UI 
+
+<img src="https://github.com/simonrenauld/09-Apache-Spark/blob/main/pictures/SparkUI.PNG" alt="alt text" width="900" height="300">
+
