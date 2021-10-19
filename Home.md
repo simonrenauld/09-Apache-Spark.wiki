@@ -26,10 +26,11 @@ https://github.com/steveloughran/winutils/blob/master/hadoop-2.7.1/bin/winutils.
 * Set SPARK_HOME = C:\spark-3.1.2-bin-hadoop2.7
 
 ### Go in folder directory and run with cmd
-
+```
 cd spark-3.1.2-bin-hadoop2.7
 cd bin
-
+```
 ### Run spark locally
-
+```
 spark-shell
+```
