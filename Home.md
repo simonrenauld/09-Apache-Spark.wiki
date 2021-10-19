@@ -25,12 +25,24 @@ https://github.com/steveloughran/winutils/blob/master/hadoop-2.7.1/bin/winutils.
 * set HADOOP_HOME = C:\Users\renau\Desktop\hadoop
 * Set SPARK_HOME = C:\spark-3.1.2-bin-hadoop2.7
 
-### Go in folder directory and run with cmd
+### Go in folder directory and run with cmd in Scala 
 ```
 cd spark-3.1.2-bin-hadoop2.7
 cd bin
 ```
 ### Run spark locally
+
+For Scala
 ```
 spark-shell
 ```
+
+For Python
+
+```
+pyspark
+```
+
+
+
+
