@@ -10,9 +10,26 @@ machines, the Spark driver requests that the cluster manager launch a process ca
 Spark executor. 
 
 
-
 ## 1.2. Installing Apache Spark Locally 
 
 
 Get download mirror : https://www.apache.org/dyn/closer.lua/spark/spark-3.1.2/spark-3.1.2-bin-hadoop2.7.tgz
+and Unzip in selected folder
 
+
+Download winutils.exe and put it in the Installations\Hadoop\bin
+https://github.com/steveloughran/winutils/blob/master/hadoop-2.7.1/bin/winutils.exe
+
+### Set Users Environment Variables
+
+* set HADOOP_HOME = C:\Users\renau\Desktop\hadoop
+* Set SPARK_HOME = C:\spark-3.1.2-bin-hadoop2.7
+
+### Go in folder directory and run with cmd
+
+cd spark-3.1.2-bin-hadoop2.7
+cd bin
+
+### Run spark locally
+
+spark-shell
