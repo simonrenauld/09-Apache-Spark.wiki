@@ -9,3 +9,10 @@ to figure out which machines to run the data processing logic on. For each one o
 machines, the Spark driver requests that the cluster manager launch a process called the
 Spark executor. 
 
+
+
+## 1.2. Installing Apache Spark Locally 
+
+
+Get download mirror : https://www.apache.org/dyn/closer.lua/spark/spark-3.1.2/spark-3.1.2-bin-hadoop2.7.tgz
+
