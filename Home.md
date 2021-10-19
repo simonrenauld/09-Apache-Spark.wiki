@@ -1,4 +1,10 @@
-Welcome to the 09-Apache-Spark wiki cookbook
+09-Apache-Spark wiki cookbook
+
+References: 
+* https://spark.apache.org/
+* https://github.com/databricks/Spark-The-Definitive-Guide
+* Apache Spark 2.x Cookbook: Cloud-ready recipes for analytics and data science
+
 
 Spark is a general distributed data processing engine built for speed, ease of use, and flexibility. The combination of these three properties is what makes Spark so popular and widely adopted in the industry. Spark is open source cluster-computing for real time processing and fast computation for Big Data.
 
