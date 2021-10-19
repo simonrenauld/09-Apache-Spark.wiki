@@ -50,8 +50,8 @@ pyspark
 
 For executor to perform work in parallel, Sparks break up the data into chunks(partitions). The core data structures are immutable, which meaning they cannot be changed after been created. To change it we have to perform a _transformation_ . 
 
-**Transformation types: **
+**Transformation types:**
 
-Narrow dependencies : 
+Narrow dependencies : Each input partition will contribute to only one output partition
 
-Wide Dependencies : 
+Wide Dependencies : Will have input partitions contributing to many output partitions
