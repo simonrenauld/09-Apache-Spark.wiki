@@ -49,12 +49,21 @@ pyspark
 <img src="https://github.com/simonrenauld/09-Apache-Spark/blob/main/pictures/pyspark.PNG" alt="alt text" width="900" height="300">
 
 
-### Partitions and Transformations
+### Partitions, Transformations and Actions
 
 For executor to perform work in parallel, Sparks break up the data into chunks(partitions). The core data structures are immutable, which meaning they cannot be changed after been created. To change it we have to perform a _transformation_ . 
 
-**Transformation types:**
+#### Transformation types:
 
-**Narrow dependencies:** Each input partition will contribute to only one output partition
+* Narrow dependencies: Each input partition will contribute to only one output partition
 
-**Wide Dependencies:** Will have input partitions contributing to many output partitions
+* Wide Dependencies:  Will have input partitions contributing to many output partitions
+
+#### Actions: An action is a series of transformations for spark to compute
+
+Count() is the action in here which represent 3 actions, view data, collect data, and write output
+```
+divisBy2 = myRange.where("number % 2 = 0")
+divisBy2.count()
+```
+
