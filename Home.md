@@ -44,3 +44,14 @@ pyspark
 ```
 
 <img src="https://github.com/simonrenauld/09-Apache-Spark/blob/main/pictures/pyspark.PNG" alt="alt text" width="900" height="300">
+
+
+### Partitions and Transformations
+
+For executor to perform work in parallel, Sparks break up the data into chunks(partitions). The core data structures are immutable, which meaning they cannot be changed after been created. To change it we have to perform a _transformation_ . 
+
+**Transformation types: **
+
+Narrow dependencies : 
+
+Wide Dependencies : 
