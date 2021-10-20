@@ -77,7 +77,3 @@ divisBy2.count()
 
 <img src="https://github.com/simonrenauld/09-Apache-Spark/blob/main/pictures/SparkUI.PNG" alt="alt text" width="800" height="500">
 
-## 1.4. Get Data for Spark Project
-```
-git submodule add https://github.com/databricks/Spark-The-Definitive-Guide
-```
