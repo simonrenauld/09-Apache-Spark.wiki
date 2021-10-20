@@ -22,24 +22,27 @@ Spark executor.
 ## 1.2. Installing Apache Spark Locally 
 
 
+### 1.2.1. Download links
 Get download mirror : https://www.apache.org/dyn/closer.lua/spark/spark-3.1.2/spark-3.1.2-bin-hadoop2.7.tgz
 and Unzip in selected folder
-
 
 Download winutils.exe and put it in the Installations\Hadoop\bin
 https://github.com/steveloughran/winutils/blob/master/hadoop-2.7.1/bin/winutils.exe
 
-### Set Users Environment Variables
+
+### 1.2.2. Set Users Environment Variables
 
 * set HADOOP_HOME = C:\Users\renau\Desktop\hadoop
 * Set SPARK_HOME = C:\spark-3.1.2-bin-hadoop2.7
 
-### Go in folder directory and run with cmd in Scala 
+
+### 1.2.2. Run In command line
+
 ```
 cd spark-3.1.2-bin-hadoop2.7
 cd bin
 ```
-### Run spark locally
+Run spark locally
 
 For Scala
 ```
@@ -55,17 +58,17 @@ pyspark
 <img src="https://github.com/simonrenauld/09-Apache-Spark/blob/main/pictures/pyspark.PNG" alt="alt text" width="900" height="300">
 
 
-### Partitions, Transformations and Actions
+### 1.2.3. Partitions, Transformations and Actions
 
 For executor to perform work in parallel, Sparks break up the data into chunks(partitions). The core data structures are immutable, which meaning they cannot be changed after been created. To change it we have to perform a _transformation_ . 
 
-#### Transformation types:
+**Transformation types:**
 
 * Narrow dependencies: Each input partition will contribute to only one output partition
 
 * Wide Dependencies:  Will have input partitions contributing to many output partitions
 
-#### Actions: An action is a series of transformations for spark to compute
+**Actions:** An action is a series of transformations for spark to compute
 
 Count() is the action in here which represent 3 actions, view data, collect data, and write output
 ```
